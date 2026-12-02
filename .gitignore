@@ -113,3 +113,6 @@ desktop.ini
 !**/.env.example
 !.env.example
 # END LOCAL BUILD EXCLUSIONS
+
+# 本地场景验证构建产物
+verify/.build/

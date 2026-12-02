@@ -4,8 +4,8 @@ export const MODULE = 'site'
 export const ENTITY = '观察点位'
 export const NAME = '观察点位'
 export const OPERATION_TERM = "确认点位"
-export const FIELDS = ["点位名称", "区域名称", "路径编号", "登记编号", "负责人", "生效版本", "附注"]
-export const REQUIRED_FIELDS = ["点位名称", "区域名称", "路径编号"]
+export const FIELDS = ["点位名称", "点位别名", "区域名称", "路径编号", "登记编号", "负责人", "生效版本", "附注"]
+export const REQUIRED_FIELDS = ["点位名称", "点位别名", "区域名称"]
 export const STATUS_ORDER = ["草稿", "待确认", "已确认", "已撤回"]
 export const ACTION_RULES: Record<string, string> = {"确认点位": "已确认", "提交确认": "待确认", "撤回记录": "已撤回"}
 
